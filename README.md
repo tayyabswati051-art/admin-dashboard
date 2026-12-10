@@ -1,5 +1,7 @@
 # ShopFlow — Admin Dashboard
 
+> **[View Live Demo](https://tayyabswati051-art.github.io/admin-dashboard/)** · [Source Code](https://github.com/tayyabswati051-art/admin-dashboard)
+
 A responsive, frontend-only commerce admin dashboard built with semantic HTML, modern CSS, vanilla JavaScript, Bootstrap Icons and Chart.js. This is a portfolio/demo project; it does not connect to a backend or database.
 
 ## Features
